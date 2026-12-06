@@ -1,0 +1,44 @@
+[
+  {
+    "id": 101,
+    "name": "Canon EOS R50",
+    "image": "canon.jpg",
+    "credit": "Precision Camera & Video",
+    "source": "https://www.precision-camera.com/canon-eos-r50-with-rf-s-18-45-f-4-5-6-3-lens-black/"
+  },
+  {
+    "id": 102,
+    "name": "Sony WH-1000XM5",
+    "image": "sony.jpg",
+    "credit": "Sony",
+    "source": "https://www.sony-asia.com/microsite/rmdc/wh-1000xm5/"
+  },
+  {
+    "id": 103,
+    "name": "Epson Home Cinema Projector",
+    "image": "epson.jpg",
+    "credit": "Epson",
+    "source": "https://epson.com.br/Para-casa/Projetores/Projetores-para-Home-Theater/Projetor-Epson-Home-Cinema-1080/p/V11H980020"
+  },
+  {
+    "id": 104,
+    "name": "Coleman Sundome Tent",
+    "image": "coleman.jpg",
+    "credit": "Coleman product listing on Walmart",
+    "source": "https://www.walmart.com/ip/14934912847"
+  },
+  {
+    "id": 105,
+    "name": "MacBook Air",
+    "image": "mac.jpg",
+    "credit": "Machines",
+    "source": "https://www.machines.com.my/products/13-inch-macbook-air-mly33zp-a"
+  },
+  {
+    "id": 106,
+    "name": "JBL Charge 5",
+    "image": "jbl.jpg",
+    "credit": "JBL",
+    "source": "https://www.jbl.com/JBLCHARGE5BLUAM.html"
+  }
+]
